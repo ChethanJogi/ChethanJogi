@@ -1,26 +1,117 @@
-# 💫 About Me:
-🔭 I'm currently working on - Strengthening my Data Structures & Algorithms skill <br><br>👯 I'm looking to collaborate on<br>- Open Source Projects<br><br>🤝 I'm looking for help with<br>- Machine Learning model deployment<br>- Open Source contributions<br><br>🌱 I'm currently learning - Machine Learning<br> Data Analytics<br><br>⚡ Fun fact - I love solving coding challenges and enjoy turning raw data into meaningful insights.
+<!-- CHETHANJOGI / GitHub profile -->
+<div align="center">
+  <img src="./assets/terminal-header.svg" alt="Terminal — Chethan G Jogi, Computer Science (Data Science) student, AI/ML enthusiast and backend developer" width="100%" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](linkedin.com/in/chethan-jogi-4872bb31a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jogichethan33@gmail.com) 
+  <a href="https://github.com/ChethanJogi"><img src="https://img.shields.io/badge/GitHub-ChethanJogi-101820?style=flat-square&logo=github&logoColor=4ADE80&labelColor=101820&color=166534" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/chethanjogi"><img src="https://img.shields.io/badge/LinkedIn-Chethan%20Jogi-166534?style=flat-square&logo=linkedin&logoColor=white&labelColor=101820" alt="LinkedIn" /></a>
+  <a href="mailto:jogichethan33@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-166534?style=flat-square&logo=gmail&logoColor=4ADE80&labelColor=101820" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=chethanjogi&label=PROFILE%20VIEWS&color=166534&style=flat-square" alt="Profile views" />
+</div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ChethanJogi&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ChethanJogi&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ChethanJogi&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## `$ whoami`
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ChethanJogi&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+```python
+class Developer:
+    name = "Chethan G Jogi"
+    education = "Computer Science (Data Science)"
+    interests = ["AI/ML", "Data Science", "Backend Development"]
+    mission = "Building intelligent systems"
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+    currently_building = "AERIS"
+    currently_learning = [
+        "Deep Learning", "Generative AI", "LLMs",
+        "Agentic AI", "MLOps", "Rust"
+    ]
+```
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ChethanJogi&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I'm a Computer Science (Data Science) student and AI/ML enthusiast interested in backend development and intelligent systems.
 
----
-[![](https://komarev.com/ghpvc/?username=ChethanJogi&icon=0&color=0)](https://visitcount.itsvg.in)
+- **Collaborate on:** AI/ML, Generative AI, Data Science and open-source projects.
+- **Looking for help with:** AI agents, Windows-native automation and intelligent systems.
+- **Ask me about:** Python, Machine Learning, Data Science, FastAPI, Data Analytics and Git.
+- **Fun fact:** I enjoy reverse engineering technology and turning complex problems into intelligent solutions.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `$ ls projects/`
+
+| Project | Focus |
+| :-- | :-- |
+| **AERIS** · Adaptive Engine for Reasoning and Intelligent Systems | Windows-native intelligent systems and AI-assisted automation — currently building |
+| **Traffic Accident Prediction & Analysis** | Machine learning and data visualization for road safety |
+| **ReportSaathi** | AI-assisted medical report understanding |
+| **Meghova** | Machine learning-based rainfall forecasting |
+
+Explore my public work in [my GitHub repositories](https://github.com/ChethanJogi?tab=repositories).
+
+## `$ cat tech-stack.txt`
+
+<div align="center">
+
+**Languages & web**
+
+<img src="https://skillicons.dev/icons?i=python,c,html,css,nodejs&theme=dark" alt="Python, C, HTML, CSS, Node.js" />
+
+**Data science & visualization**
+
+<img src="https://img.shields.io/badge/Pandas-101820?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/scikit--learn-101820?style=for-the-badge&logo=scikit-learn&logoColor=F7931E" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Chart.js-101820?style=for-the-badge&logo=chartdotjs&logoColor=FF6384" alt="Chart.js" />
+
+**Backend, database & developer tools**
+
+<img src="https://skillicons.dev/icons?i=fastapi,mongodb,docker,git,postman&theme=dark" alt="FastAPI, MongoDB, Docker, Git, Postman" />
+
+</div>
+
+## `$ git log --stats`
+
+<div align="center">
+  <a href="https://github.com/ChethanJogi">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ChethanJogi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9&icon_color=4ADE80" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/ChethanJogi?tab=repositories">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChethanJogi&layout=compact&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9" alt="Most-used languages in public repositories — not a measure of proficiency" />
+  </a>
+  <br />
+  <a href="https://github.com/ChethanJogi">
+    <img width="85%" src="https://streak-stats.demolab.com/?user=ChethanJogi&theme=dark&hide_border=true&background=0D1117&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80&sideNums=C9D1D9&currStreakNum=4ADE80&sideLabels=C9D1D9&dates=9CA3AF" alt="GitHub contribution streak" />
+  </a>
+</div>
+
+## `$ cat activity.log`
+
+<div align="center">
+  <a href="https://github.com/ChethanJogi">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ChethanJogi&bg_color=0D1117&color=4ADE80&line=22C55E&point=C9D1D9&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+  </a>
+</div>
+
+## `$ ls achievements/`
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img width="95%" src="https://github-profile-trophy.vercel.app/?username=ChethanJogi&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub profile trophies" />
+  </a>
+</div>
+
+## `$ ./contribution-snake.sh`
+
+<!-- Generated by .github/workflows/snake.yml. Run once to populate the profile-snake branch. -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-snake/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-snake/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-snake/github-snake.svg" alt="Animated snake generated from my GitHub contributions" />
+  </picture>
+</div>
+
+## `$ contact --list`
+
+- **GitHub:** [ChethanJogi](https://github.com/ChethanJogi)
+- **LinkedIn:** [chethanjogi](https://linkedin.com/in/chethanjogi)
+- **Email:** [jogichethan33@gmail.com](mailto:jogichethan33@gmail.com)
+
+<div align="center">
+  <img src="./assets/terminal-footer.svg" alt="Terminal — Keep learning. Keep building." width="100%" />
+</div>
+
+<!-- Inspiration: https://github.com/abhisheknaiidu/awesome-github-profile-readme -->
