@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 86" role="img" aria-labelledby="title">
+  <title id="title">Keep learning. Keep building.</title>
+  <rect x="1" y="1" width="898" height="84" rx="12" fill="#0D1117" stroke="#244737" stroke-width="2"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="16">
+    <text x="25" y="33" fill="#4ADE80">chethan@github:~$ <tspan fill="#E2E8E4">echo "Keep learning. Keep building."</tspan></text>
+    <text x="25" y="60" fill="#A6B8AB">Keep learning. Keep building.</text>
+    <rect x="850" y="49" width="12" height="17" rx="1" fill="#4ADE80"/>
+  </g>
+</svg>
