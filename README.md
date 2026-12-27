@@ -66,10 +66,10 @@ Explore my public work in [my GitHub repositories](https://github.com/ChethanJog
 
 <div align="center">
   <a href="https://github.com/ChethanJogi">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ChethanJogi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9&icon_color=4ADE80" alt="GitHub statistics" />
+    <img width="49%" src="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-cards/stats.svg" alt="GitHub statistics" />
   </a>
   <a href="https://github.com/ChethanJogi?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChethanJogi&layout=compact&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9" alt="Most-used languages in public repositories — not a measure of proficiency" />
+    <img width="49%" src="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-cards/languages.svg" alt="Most-used languages in public repositories — not a measure of proficiency" />
   </a>
   <br />
   <a href="https://github.com/ChethanJogi">
@@ -81,7 +81,7 @@ Explore my public work in [my GitHub repositories](https://github.com/ChethanJog
 
 <div align="center">
   <a href="https://github.com/ChethanJogi">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ChethanJogi&bg_color=0D1117&color=4ADE80&line=22C55E&point=C9D1D9&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+    <img width="100%" src="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-cards/activity-graph.svg" alt="GitHub contribution activity graph" />
   </a>
 </div>
 
@@ -89,7 +89,7 @@ Explore my public work in [my GitHub repositories](https://github.com/ChethanJog
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img width="95%" src="https://github-profile-trophy.vercel.app/?username=ChethanJogi&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub profile trophies" />
+    <img width="95%" src="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-cards/trophy.svg" alt="GitHub profile trophies" />
   </a>
 </div>
 
