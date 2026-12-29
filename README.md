@@ -73,8 +73,8 @@ Explore my public work in [my GitHub repositories](https://github.com/ChethanJog
   </a>
   <br />
   <a href="https://github.com/ChethanJogi">
-    <img width="85%" src="[https://streak-stats.demolab.com/?user=ChethanJogi&theme=dark&hide_border=true&background=0D1117&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80&sideNums=C9D1D9&currStreakNum=4ADE80&sideLabels=C9D1D9&dates=9CA3AF" alt="GitHub contribution streak](https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-cards/streak.svg)" />
-  </a>
+  <img width="85%" src="https://raw.githubusercontent.com/ChethanJogi/ChethanJogi/profile-cards/streak.svg" alt="GitHub contribution streak" />
+</a>
 </div>
 
 ## `$ cat activity.log`
