@@ -4,7 +4,7 @@ name: Update profile cards
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 0 * * *'
+    - cron: '17 */6 * * *'
 
 permissions:
   contents: write
@@ -48,6 +48,13 @@ jobs:
           username: ChethanJogi
           theme: matrix
           output_path: dist/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=ChethanJogi&theme=dark&hide_border=true&background=0D1117&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80&sideNums=C9D1D9&currStreakNum=4ADE80&sideLabels=C9D1D9&dates=9CA3AF
+          path: dist/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish profile cards
